@@ -37,22 +37,22 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000003111397102" />
-      <entry key="S2" value="1.0320501423407693" />
-      <entry key="S5" value="1.4432211742755023" />
-      <entry key="S10" value="2.134345252970551" />
-      <entry key="S30" value="3.4016147779107357" />
-      <entry key="S60" value="4.779705489342412" />
-      <entry key="M2" value="8.063752193180477" />
-      <entry key="M5" value="19.267185618607222" />
-      <entry key="M10" value="35.59385161060191" />
-      <entry key="M15" value="48.140882888883816" />
-      <entry key="M30" value="69.77152333577291" />
-      <entry key="H1" value="86.39052053658514" />
-      <entry key="H2" value="96.81380704064087" />
-      <entry key="H4" value="102.66728707199158" />
-      <entry key="D1" value="107.90949123705238" />
-      <entry key="W1" value="108.8433303114591" />
+      <entry key="MS500" value="1.0001910260246338" />
+      <entry key="S2" value="1.1268757595961731" />
+      <entry key="S5" value="1.578767187444853" />
+      <entry key="S10" value="2.0441915161089765" />
+      <entry key="S30" value="2.5994927246203368" />
+      <entry key="S60" value="2.8383347974473008" />
+      <entry key="M2" value="3.5579315931026936" />
+      <entry key="M5" value="6.174839134315241" />
+      <entry key="M10" value="8.742536013321237" />
+      <entry key="M15" value="11.035079643957841" />
+      <entry key="M30" value="22.460760057001576" />
+      <entry key="H1" value="48.20089373918769" />
+      <entry key="H2" value="78.5394912971625" />
+      <entry key="H4" value="102.3803452103058" />
+      <entry key="D1" value="128.82519530204146" />
+      <entry key="W1" value="134.09784405960187" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -74,23 +74,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8950250709279725" />
-      <entry key="MS500" value="0.9780637789952604" />
-      <entry key="S2" value="1.0256661391011506" />
-      <entry key="S5" value="1.4288298058559938" />
-      <entry key="S10" value="2.112681297884346" />
-      <entry key="S30" value="3.3667835645296376" />
-      <entry key="S60" value="4.652855078371744" />
-      <entry key="M2" value="7.818945234430168" />
-      <entry key="M5" value="19.022406898932733" />
-      <entry key="M10" value="35.418735044200744" />
-      <entry key="M15" value="48.00644769491762" />
-      <entry key="M30" value="69.692383967659" />
-      <entry key="H1" value="86.34706675111426" />
-      <entry key="H2" value="96.79095184982867" />
-      <entry key="H4" value="102.65555399487458" />
-      <entry key="D1" value="107.90749110432206" />
-      <entry key="W1" value="108.84304345539827" />
+      <entry key="MS100" value="5.343230963187204E-4" />
+      <entry key="MS500" value="0.22163207173737795" />
+      <entry key="S2" value="0.7699437378034251" />
+      <entry key="S5" value="1.349694620621729" />
+      <entry key="S10" value="1.8873503419905235" />
+      <entry key="S30" value="2.5302752308987877" />
+      <entry key="S60" value="2.8003521012422867" />
+      <entry key="M2" value="3.5351184807522835" />
+      <entry key="M5" value="6.16041162792138" />
+      <entry key="M10" value="8.732546374501434" />
+      <entry key="M15" value="11.025559378682749" />
+      <entry key="M30" value="22.446132831038906" />
+      <entry key="H1" value="48.18253886335677" />
+      <entry key="H2" value="78.52411449486816" />
+      <entry key="H4" value="102.37029960604079" />
+      <entry key="D1" value="128.82309511954543" />
+      <entry key="W1" value="134.0975320505778" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -137,7 +137,8 @@
       <workItem from="1795602243294" duration="2956000" />
       <workItem from="1795788598022" duration="15000" />
       <workItem from="1795788626504" duration="49000" />
-      <workItem from="1796011554438" duration="976000" />
+      <workItem from="1796011554438" duration="4506000" />
+      <workItem from="1796200667724" duration="876000" />
     </task>
     <task id="LOCAL-00001" summary="Initial commit">
       <option name="closed" value="true" />
@@ -155,7 +156,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795606896690</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Avg cal">
+      <option name="closed" value="true" />
+      <created>1796012614723</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1796012614723</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -167,6 +176,6 @@
     <option name="LAST_COMMIT_MESSAGE" value="Avg cal" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/StudentDashBoard$main.coverage" NAME="main Coverage Results" MODIFIED="1796012494133" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/StudentDashBoard$main.coverage" NAME="main Coverage Results" MODIFIED="1796224981107" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
